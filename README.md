@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Haider%20Ali%20Khan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20AI%20Specialist%20%7C%20Digital%20Innovator&descAlignY=51&descAlign=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Haider%20Ali%20Khan&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20AI%20Specialist%20%7C%20Digital%20Innovator&descAlignY=51&descAlign=50"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=16A34A&center=true&vCenter=true&random=false&width=700&lines=🚀+Building+the+Future+of+Web;🤖+AI+Integration+Specialist;⚡+React+%2B+Node.js+Expert;🌍+Available+for+Freelance+Worldwide;💡+Turning+Ideas+Into+Reality" alt="Typing SVG" />
 
@@ -53,10 +53,10 @@ const haider = {
 ---
 
 ## 🚀 Live Projects — Real Work, Real Results
-
+<p align="center"><i>Click any project to see it live — real work, real results 🚀</i></p>
 <table>
 <tr>
-<td width="50%">
+<td width="48%">
 
 ### 🔍 Truth Lens AI
 AI-powered fake news detector. Real-time fact checking using OpenRouter API.
